@@ -12,4 +12,4 @@ A responsive Amazon e-commerce clone built with HTML, CSS, and JavaScript. Users
 
 ## Author
 *Manish Pal* - Frontend Developer  
-GitHub: [https://github.com/yourusername](https://github.com/yourusername)
+GitHub: [https://github.com/yourusername](https://github.com/palmanish-coder)
