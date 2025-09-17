@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 50px;
+  background: #f9f9f9;
+}
+
+#digitalClock {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.timer-box {
+  margin-top: 50px;
+  padding: 20px;
+  border: 2px solid #333;
+  display: inline-block;
+  border-radius: 10px;
+  background: white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+#countdown {
+  font-size: 24px;
+  margin-top: 20px;
+  color: red;
+}
+
+#message {
+  font-size: 22px;
+  margin-top: 20px;
+  font-weight: bold;
+  color: green;
+}
